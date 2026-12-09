@@ -1,0 +1,6 @@
+﻿/* Uygulamanın genel stilleri. Tailwind'i buradan yüklüyoruz. */
+@import "tailwindcss";
+
+body {
+  margin: 0;
+}
