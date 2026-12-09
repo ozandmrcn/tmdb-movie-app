@@ -47,4 +47,4 @@ npm run build
 
 ## Canlı Demo
 
-- [Canlı Demo Linki](BURAYA_VERCEL_LINKI_GELECEK)
+- [Canlı Demo Linki](https://tmdbmovie-app.vercel.app/)
