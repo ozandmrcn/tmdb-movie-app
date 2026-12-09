@@ -1,4 +1,4 @@
-﻿// Üst menü bileşeni.
+// Üst menü bileşeni.
 // Sayfalar arası geçiş linkleri ve favori sayısı burada duruyor.
 
 import { Link, NavLink } from 'react-router-dom'

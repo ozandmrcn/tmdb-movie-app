@@ -1,4 +1,4 @@
-﻿// TMDB'den gelen film verilerinin tipleri burada.
+// TMDB'den gelen film verilerinin tipleri burada.
 // API cevaplarını da burada tanımlıyoruz ki her yerde aynı tipi kullanalım.
 
 export interface Movie {

@@ -1,4 +1,4 @@
-﻿// TMDB isteklerini burada topluyoruz.
+// TMDB isteklerini burada topluyoruz.
 // RTK Query sayesinde yükleniyor/hata durumlarını ve veriyi hook'larla almak kolay oluyor.
 
 import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react'

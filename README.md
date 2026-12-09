@@ -1,4 +1,4 @@
-﻿# Film Uygulaması
+# Film Uygulaması
 
 TMDB API kullanarak film listeleyen basit bir React uygulaması.
 

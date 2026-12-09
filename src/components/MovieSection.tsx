@@ -1,4 +1,4 @@
-﻿// Başlık ve film listesini birlikte gösteren bölüm bileşeni.
+// Başlık ve film listesini birlikte gösteren bölüm bileşeni.
 // Mobilde yana kaydırma, geniş ekranda grid kullanıyoruz.
 
 import type { Movie } from '../types/movie'

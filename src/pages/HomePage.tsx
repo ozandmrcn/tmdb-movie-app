@@ -1,4 +1,4 @@
-﻿// Ana sayfa: üç film listesini burada gösteriyoruz.
+// Ana sayfa: üç film listesini burada gösteriyoruz.
 
 import MovieSection from '../components/MovieSection'
 import {

@@ -1,4 +1,4 @@
-﻿// Hata durumunda kullanıcıya kısa bir mesaj gösteriyoruz.
+// Hata durumunda kullanıcıya kısa bir mesaj gösteriyoruz.
 
 interface ErrorMessageProps {
   mesaj?: string

@@ -1,4 +1,4 @@
-﻿// Yükleniyor durumunu göstermek için küçük bir bileşen.
+// Yükleniyor durumunu göstermek için küçük bir bileşen.
 
 interface LoadingProps {
   mesaj?: string

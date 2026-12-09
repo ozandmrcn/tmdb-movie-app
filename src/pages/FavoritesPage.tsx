@@ -1,4 +1,4 @@
-﻿// Favorilere eklenen filmleri gösteren sayfa.
+// Favorilere eklenen filmleri gösteren sayfa.
 // Burada API yok, listeyi Redux store'dan okuyup gösteriyoruz.
 
 import { Link } from 'react-router-dom'

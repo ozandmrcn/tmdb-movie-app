@@ -1,4 +1,4 @@
-﻿// Redux store ayarı.
+// Redux store ayarı.
 // Hem TMDB API'sini hem de favori listesini burada bağlıyoruz.
 
 import { configureStore } from '@reduxjs/toolkit'

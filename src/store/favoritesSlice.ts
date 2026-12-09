@@ -1,4 +1,4 @@
-﻿// Favori filmleri tutan Redux slice'ı.
+// Favori filmleri tutan Redux slice'ı.
 // Listeyi localStorage'a yazıyoruz ki sayfa yenilenince kaybolmasın.
 
 import { createSlice, type PayloadAction } from '@reduxjs/toolkit'

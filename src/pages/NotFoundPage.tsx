@@ -1,4 +1,4 @@
-﻿// Bulunamayan sayfalar için basit bir 404 ekranı.
+// Bulunamayan sayfalar için basit bir 404 ekranı.
 
 import { Link } from 'react-router-dom'
 

@@ -1,4 +1,4 @@
-﻿// Favoriye ekleme/çıkarma butonu.
+// Favoriye ekleme/çıkarma butonu.
 // Kartın içinde kullanıldığı için tıklayınca detay sayfasına gitmesini engelliyoruz.
 
 import type { MouseEvent } from 'react'

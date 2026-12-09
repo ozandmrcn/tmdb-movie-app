@@ -1,4 +1,4 @@
-﻿// Seçilen filmin detaylarını gösteren sayfa.
+// Seçilen filmin detaylarını gösteren sayfa.
 
 import { Link, useParams } from 'react-router-dom'
 import ErrorMessage from '../components/ErrorMessage'

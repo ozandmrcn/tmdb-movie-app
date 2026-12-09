@@ -1,4 +1,4 @@
-﻿// Uygulamanın ana bileşeni.
+// Uygulamanın ana bileşeni.
 // Sayfa yönlendirmelerini burada tanımlıyoruz.
 
 import { Route, Routes } from 'react-router-dom'

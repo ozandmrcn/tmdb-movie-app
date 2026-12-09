@@ -1,4 +1,4 @@
-﻿// Uygulamanın giriş noktası.
+// Uygulamanın giriş noktası.
 // Burada Redux store'u ve Router'ı tüm uygulamaya sarıyoruz.
 
 import { StrictMode } from 'react'

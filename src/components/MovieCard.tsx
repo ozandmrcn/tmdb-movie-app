@@ -1,4 +1,4 @@
-﻿// Tek bir filmi kart olarak gösteren bileşen.
+// Tek bir filmi kart olarak gösteren bileşen.
 // Postere tıklayınca detay sayfasına gider.
 
 import { Link } from 'react-router-dom'
